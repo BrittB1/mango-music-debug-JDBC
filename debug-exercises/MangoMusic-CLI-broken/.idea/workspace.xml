@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c31d6f57-950d-42f2-9848-9bc96c0fa94e" name="Changes" comment="Fixed Bugs #1 - #5">
+      <change afterPath="$PROJECT_DIR$/../../capstones/AccountingLedger" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Animals/Farm/Cow.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Animals/Farm/Goat.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Animals/Farm/Pig.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Animals/Pets/Cat.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Foods/BBQ/Ribs.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Foods/BBQ/Sausage.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Foods/Mexican/Chile Rellano.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/Califiornia/Redwood National Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/Califiornia/Yosemite National Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/Florida/Blue Spring State Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/Iowa/Maquoketa-Caves-State-Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/New-York/Adirondack-Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/New-York/Niagara-Falls-State-Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/VirtualWorld/Parks/Texas/Mineral Wells State Park.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/sakila-db/sakila-data.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../command-line/sakila-db/sakila.mwb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/MangoMusic-CLI-broken.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/config/DatabaseConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/data/AlbumDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/data/AlbumPlayDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/data/ArtistDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/data/DataManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/data/ReportsDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/data/UserDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mangomusic/models/Album.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../__MACOSX/._MangoMusic-CLI-broken" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../__MACOSX/MangoMusic-CLI-broken/.idea/._vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../__MACOSX/debug_mangomusic/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug-project.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_02_top_albums_this_month.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_02_top_albums_this_month_fixed.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_03_user_retention_7day.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_03_user_retention_7day_fixed.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_05_artist_revenue_projection_fixed.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_06_churn_risk_users.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/broken_reports/report_06_churn_risk_users_fixed.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../debug_mangomusic/feature_tickets/feature_report_01_listening_activity_by_subscription.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../mangomusic_dbdump.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../lease_contract_by_VIN.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../specific_car.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-1/MethodPractice" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-1/PayrollCalculator" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-2/AddressBuilder" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-2/CellPhoneApplication" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-2/LoopingExercises" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-2/workshop-2/FamousQuotes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-3/ExerciseFiles/DataFiles/employees.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-3/ExerciseFiles/DataFiles/goldilocks.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-3/PayrollCalculator" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-4/BlackJack" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/AbstractAssets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/LibraryManagementSystem/src/main/java/com/pluralsight/model/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/LibraryManagementSystem/src/main/java/com/pluralsight/service/Library.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/LibraryManagementSystem/src/main/java/com/pluralsight/ui/LibrarySystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/LibraryManagementSystem/src/main/resources/feature-tickets.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/LibraryManagementSystem/src/test/java/com/pluralsight/model/MovieTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/LibraryManagementSystem/src/main/java/com/pluralsight/model/Item.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/LibraryManagementSystem/src/main/java/com/pluralsight/model/Magazine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/LibraryManagementSystem/src/main/java/com/pluralsight/model/Member.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/LibraryManagementSystem/src/test/java/com/pluralsight/TestRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/LibraryManagementSystem/src/test/java/com/pluralsight/model/BookTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/bonus-tickets.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-5/debug-project/debug-project/feature-tickets.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workbook-7/exercise2.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workshop-1/financial-calculators" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../workshop-2-online-store/OnlineStore" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager" show_ignored="true">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="module" />
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="36LXQJnIcYKEh9b7NBxJLXztrsW" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/comat/pluralsight",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.editor",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="App" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="com.mangomusic.Main" />
+      <module name="MangoMusic-CLI" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="MangoMusic-CLI-broken" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="MangoMusic-CLI-broken" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c31d6f57-950d-42f2-9848-9bc96c0fa94e" name="Changes" comment="" />
+      <created>1764786807847</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764786807847</updated>
+      <workItem from="1764786809007" duration="215000" />
+      <workItem from="1764787037384" duration="72000" />
+      <workItem from="1764854266794" duration="109000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$USER_HOME$" />
+    </ignored-roots>
+    <MESSAGE value="Fixed Bug #1: Artist Search Causes Performance Issues" />
+    <MESSAGE value="Fixed Bugs #1 - #5" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed Bugs #1 - #5" />
+  </component>
+</project>
